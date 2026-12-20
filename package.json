@@ -1,0 +1,12 @@
+{
+  "name": "crestovia-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node dev-server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@vercel/blob": "^1.1.1",
+    "marked": "^12.0.2"
+  }
+}

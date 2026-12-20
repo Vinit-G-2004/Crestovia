@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--HEAD-->
+<title>Crestovia | Digital Marketing & AI Automation Agency, Pune</title>
+<meta name="claude:search" content="Crestovia's agency website: a single-scroll page with a 3D animated marketing growth chart, services, industries and clients, case studies with lead results, a YouTube Shorts video gallery, about, blog and a contact form with WhatsApp. Navy and orange brand colours on a light background with dark bands, like a premium agency landing page.">
+<meta name="description" content="Crestovia is a Pune digital marketing agency offering website development, SEO, Google Ads, Meta Ads, branding, AI automation and performance marketing.">
+<!--/HEAD-->
+<meta name="theme-color" content="#0A1F4D">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.remove('no-js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduced')</script>
+</head>
+<body>
+<div id="intro" aria-hidden="true">
+  <div>
+    <svg viewBox="0 0 120 120"><g class="bars"><rect x="14" y="70" width="16" height="36" rx="3"/><rect x="38" y="56" width="16" height="50" rx="3"/><rect x="62" y="42" width="16" height="64" rx="3"/><rect class="hot" x="86" y="24" width="16" height="82" rx="3"/></g><path class="trend" d="M10 66 L40 50 L64 40 L94 16"/><path class="tip" d="M86 12 L104 8 L98 26 Z"/></svg>
+    <small>Building your growth…</small>
+  </div>
+</div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="grain" aria-hidden="true"></div>
+<div id="bar" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+
+<header>
+  <nav class="nav wrap" id="nav" aria-label="Main">
+    <a class="logo" href="#home" aria-label="Crestovia home"><img src="assets/logo-h.png" alt="Crestovia" width="150" height="34"></a>
+    <ul id="navlinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#work">Our work</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#blogs">Blogs</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+    <button class="icon-btn" id="soundBtn" aria-label="Turn sound on" title="Sound"><span class="eq"><i></i><i></i><i></i><i></i></span></button>
+    <a class="btn primary cta-desk" href="#contact">Let's talk</a>
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </nav>
+</header>
+<nav id="dots" aria-label="Sections"></nav>
+
+<main>
+  <section id="home" data-tone="light" data-label="Home">
+    <div class="hero-video" id="heroVideo" hidden></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="heroTitle"><span class="line"><span>We build brands</span></span><span class="line"><span>that sell.</span></span></h1>
+        <p class="lead" id="heroSub">We help ambitious businesses grow through data-driven marketing, creative design, and intelligent technology solutions that generate measurable business results.</p>
+        <div class="rot">We specialize in <b id="rot">Performance Marketing</b></div>
+        <div class="ctas">
+          <a class="btn primary" href="#contact" id="heroCta">Get a free marketing audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="#work">See our work</a>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+      <div aria-hidden="true"></div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><i></i>Scroll</div>
+  </section>
+
+  <section id="services" data-tone="light" data-label="Services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><div class="kicker">Services</div><h2>Everything your growth needs, under one roof</h2></div>
+        <p class="lead">End-to-end digital solutions engineered to elevate your brand, amplify your reach and deliver measurable business growth.</p>
+      </div>
+      <div class="svc-grid" id="svcGrid"></div>
+    </div>
+  </section>
+
+  <section id="industries" class="dark" data-tone="dark" data-label="Industries">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><div class="kicker">Industries & clients</div><h2>Built deep in real estate. Growing across sectors.</h2></div>
+        <p class="lead">Pick an industry to see the brands we work with.</p>
+      </div>
+      <div class="ind reveal">
+        <div class="ind-tabs" id="indTabs" role="tablist" aria-label="Industries"></div>
+        <div class="ind-panel" id="indPanel" role="tabpanel"></div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+  </section>
+
+  <section id="work" data-tone="light" data-label="Our work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><div class="kicker">Case studies</div><h2>Launches we've filled with buyers</h2></div>
+        <div class="rail-nav"><button class="icon-btn" data-rail="caseRail" data-dir="-1" aria-label="Previous case study">←</button><button class="icon-btn" data-rail="caseRail" data-dir="1" aria-label="Next case study">→</button></div>
+      </div>
+      <div class="chips reveal" id="caseChips" style="margin-bottom:26px"></div>
+    </div>
+    <div class="wrap"><div class="rail" id="caseRail" tabindex="0" aria-label="Case studies"></div></div>
+  </section>
+
+  <section id="videos" class="dark" data-tone="dark" data-label="Videos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><div class="kicker">Video gallery</div><h2>Reels & Shorts that stop the scroll</h2></div>
+        <div class="rail-nav"><button class="icon-btn" data-rail="shortRail" data-dir="-1" aria-label="Previous video">←</button><button class="icon-btn" data-rail="shortRail" data-dir="1" aria-label="Next video">→</button></div>
+      </div>
+      <div class="chips reveal" id="vidChips" style="margin-bottom:26px"></div>
+      <div class="rail shorts" id="shortRail" tabindex="0" aria-label="Videos"></div>
+    </div>
+  </section>
+
+  <section id="about" data-tone="light" data-label="About us">
+    <div class="wrap">
+      <div class="about">
+        <div class="txt reveal">
+          <div class="kicker">About us</div>
+          <h2 id="aboutHead" style="margin-bottom:24px">Results, not just reports.</h2>
+          <div id="aboutBody"></div>
+          <div class="founders" id="founders"></div>
+        </div>
+        <figure class="reveal" id="aboutImg"></figure>
+      </div>
+      <div class="vm reveal" id="vm"></div>
+      <div class="values reveal" id="values"></div>
+    </div>
+  </section>
+
+  <section id="blogs" data-tone="light" data-label="Blogs">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><div class="kicker">Insights</div><h2>Notes on growth, ads & AI</h2></div>
+        <button class="btn ghost" id="allPosts">All articles</button>
+      </div>
+      <div class="posts" id="posts"></div>
+    </div>
+  </section>
+
+  <section id="faq" data-tone="light" data-label="FAQ" style="padding-top:40px">
+    <div class="wrap faq">
+      <div class="reveal"><div class="kicker">FAQ</div><h2>Questions before you reach out?</h2></div>
+      <div id="faqList" class="reveal"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="dark" data-tone="dark" data-label="Contact us">
+    <div class="wrap contact">
+      <div class="reveal">
+        <div class="kicker">Contact us</div>
+        <h2>Let's build something extraordinary</h2>
+        <p class="lead" style="margin-top:18px">Start with a free marketing consultation and audit. We typically respond within 24 hours.</p>
+        <div class="info" id="info"></div>
+      </div>
+      <form class="card reveal" id="leadForm" novalidate>
+        <div class="fgrid">
+          <div class="f"><label for="fName">Full name *</label><input id="fName" name="name" autocomplete="name" required></div>
+          <div class="f"><label for="fPhone">Phone *</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="f"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email"></div>
+          <div class="f"><label for="fCompany">Company</label><input id="fCompany" name="company" autocomplete="organization"></div>
+          <div class="f"><label for="fService">Service</label><select id="fService" name="service"></select></div>
+          <div class="f"><label for="fBudget">Monthly budget</label><select id="fBudget" name="budget"></select></div>
+          <div class="f full"><label for="fMsg">Tell us about your project</label><textarea id="fMsg" name="message"></textarea></div>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </div>
+        <div class="form-foot">
+          <button class="btn primary" type="submit">Send enquiry</button>
+          <a class="btn wa" id="formWa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="dark" data-tone="dark">
+  <div class="wrap">
+    <div class="top">
+      <div><img src="assets/logo-white.png" alt="Crestovia"><p id="footText"></p><div class="socials" id="socials"></div></div>
+      <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#industries">Industries</a></li><li><a href="#work">Our work</a></li><li><a href="#videos">Videos</a></li><li><a href="#about">About us</a></li><li><a href="#blogs">Blogs</a></li></ul></div>
+      <div><h4>Contact</h4><ul id="footContact"></ul></div>
+    </div>
+    <div class="bottom"><span>© <span id="year"></span> Crestovia. All rights reserved.</span><span>Baner, Pune · Made with intent</span></div>
+  </div>
+</footer>
+
+<a id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden><span class="lbl" id="waLbl">Chat with us</span><span class="b"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8z"/></svg></span></a>
+
+<div id="hint" role="dialog" aria-label="Sound"><span>This site has sound design.</span><button id="hintOn">Turn on</button><button class="x" id="hintX" aria-label="Dismiss">✕</button></div>
+
+<div id="sheet" aria-hidden="true">
+  <div class="bg" data-close></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <button class="icon-btn close" data-close aria-label="Close">✕</button>
+    <div class="inner" id="sheetBody"></div>
+  </div>
+</div>
+
+<!--DATA-->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

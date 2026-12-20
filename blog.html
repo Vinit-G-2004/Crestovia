@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--HEAD--><title>{{title}}</title><!--/HEAD-->
+<meta name="theme-color" content="#0A1F4D">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F4D;--orange:#FF7A00;--paper:#F5F7FB;--ink:#0B1530;--muted:#5A6684}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 Inter,system-ui,sans-serif}
+a{color:var(--orange)}img{max-width:100%;border-radius:18px}
+header{background:var(--navy);color:#fff;padding:18px 0 90px}
+.w{width:min(780px,100% - 40px);margin-inline:auto}
+nav{display:flex;justify-content:space-between;align-items:center;width:min(1100px,100% - 40px);margin:0 auto 70px}
+nav img{height:34px;border-radius:0}nav a.back{color:#C9D3EA;text-decoration:none;font:600 15px Outfit,sans-serif}
+.cat{color:#FF9A3D;font:600 14px Outfit,sans-serif}
+h1{font:700 clamp(34px,5vw,54px)/1.08 Outfit,sans-serif;letter-spacing:-.02em;margin:12px 0 18px}
+.meta{color:#A9B5D3;font-size:15px}
+article{background:#fff;border-radius:26px;padding:44px;margin-top:-60px;box-shadow:0 30px 60px -40px rgba(10,31,77,.5)}
+article h2,article h3{font-family:Outfit,sans-serif;line-height:1.2;margin:34px 0 10px}
+.cover{margin:-44px -44px 34px;border-radius:26px 26px 0 0;width:calc(100% + 88px);max-width:none}
+.cta{margin:40px 0;padding:30px;border-radius:22px;background:linear-gradient(130deg,var(--navy),#163A8A);color:#fff}
+.cta b{font:700 24px Outfit,sans-serif;display:block;margin-bottom:6px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:12px;background:var(--orange);color:#fff;text-decoration:none;font:600 15px Outfit,sans-serif;margin:14px 10px 0 0}
+.cta a.wa{background:#1FAF55}
+.more{display:grid;gap:12px;margin:0 0 70px}.more a{display:block;padding:20px 22px;border-radius:18px;background:#fff;text-decoration:none;color:var(--ink)}
+.more small{color:var(--orange);font:600 13px Outfit,sans-serif;display:block}.more b{font:600 18px Outfit,sans-serif}
+footer{background:var(--navy);color:#A9B5D3;text-align:center;padding:30px;font-size:14px}
+@media(max-width:600px){article{padding:26px}.cover{margin:-26px -26px 26px;width:calc(100% + 52px)}}
+</style>
+</head>
+<body>
+<header>
+  <nav><a href="/"><img src="/assets/logo-h-white.png" alt="Crestovia"></a><a class="back" href="/#blogs">← All articles</a></nav>
+  <div class="w"><div class="cat">{{category}}</div><h1>{{title}}</h1><div class="meta">{{meta}}</div></div>
+</header>
+<main class="w">
+  <article>{{cover}}{{body}}
+    <div class="cta"><b>Want a free marketing audit?</b>Talk to Crestovia in Pune — we reply within 24 hours.<br><a href="/#contact">Get in touch</a><a class="wa" href="{{wa}}" target="_blank" rel="noopener">WhatsApp us</a></div>
+  </article>
+  <h3 style="font-family:Outfit,sans-serif;margin:50px 0 16px">Keep reading</h3>
+  <div class="more">{{more}}</div>
+</main>
+<footer>© Crestovia · Baner, Pune · {{phone}}</footer>
+</body>
+</html>

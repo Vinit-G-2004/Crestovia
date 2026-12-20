@@ -1,0 +1,467 @@
+{
+ "settings": {
+  "siteName": "Crestovia",
+  "metaTitle": "Crestovia | Digital Marketing & AI Automation Agency, Pune",
+  "metaDescription": "Crestovia is a Pune digital marketing agency offering website development, SEO, Google Ads, Meta Ads, branding, AI automation, CRM automation, social media marketing and performance marketing.",
+  "ogImage": "/assets/og.png",
+  "siteUrl": "https://crestovia.in",
+  "googleVerification": "",
+  "ga4Id": "",
+  "metaPixelId": "",
+  "heroTitle": "We build brands that sell.",
+  "heroSubtitle": "We help ambitious businesses grow through data-driven marketing, creative design, and intelligent technology solutions that generate measurable business results.",
+  "heroRotating": "Performance Marketing, Meta Ads, Google Ads, Real Estate Lead Generation, SEO, AI Automation, Web & App Development",
+  "heroVideo": "",
+  "heroCtaText": "Get a free marketing audit",
+  "email": "contact@crestovia.in",
+  "phone": "+91 8830815380",
+  "address": "Baner, Pune, Maharashtra, India",
+  "hours": "Mon – Fri: 9:00 AM – 6:00 PM IST",
+  "mapUrl": "https://maps.google.com/?q=Baner,Pune",
+  "whatsappNumber": "918830815380",
+  "whatsappMessage": "Hi Crestovia, I'd like a free marketing consultation for my business.",
+  "whatsappFloat": true,
+  "whatsappLabel": "Chat with us",
+  "leadWebhook": "",
+  "instagram": "https://www.instagram.com/crestovia_agency",
+  "linkedin": "https://www.linkedin.com/company/133375646/",
+  "facebook": "",
+  "youtube": "",
+  "soundEnabled": true,
+  "soundDefaultOn": false,
+  "soundVolume": 0.5,
+  "show3d": true,
+  "navy": "#0A1F4D",
+  "orange": "#FF7A00",
+  "footerText": "A digital marketing agency partnering with ambitious brands to engineer growth through strategy, design, and performance marketing that delivers measurable results.",
+  "sections": {
+   "services": true,
+   "industries": true,
+   "work": true,
+   "videos": true,
+   "about": true,
+   "blogs": true,
+   "faq": true,
+   "contact": true
+  }
+ },
+ "stats": [
+  {
+   "id": "s1",
+   "value": "50+",
+   "label": "Projects"
+  },
+  {
+   "id": "s2",
+   "value": "20+",
+   "label": "Clients"
+  },
+  {
+   "id": "s3",
+   "value": "5,300+",
+   "label": "Leads generated"
+  },
+  {
+   "id": "s4",
+   "value": "95%",
+   "label": "Client satisfaction"
+  }
+ ],
+ "services": [
+  {
+   "id": "real-estate",
+   "title": "Real Estate Marketing",
+   "icon": "building",
+   "summary": "Premium marketing for property developers who demand excellence.",
+   "detail": "End-to-end branding, property marketing and digital campaigns that position your developments as the definitive choice in competitive markets — brand identity, property creatives, brochures, social campaigns and launch strategy.",
+   "points": "Brand identity system, Brochures & print, Social media creatives, Launch campaigns, Performance reports"
+  },
+  {
+   "id": "ads",
+   "title": "Google & Meta Ads",
+   "icon": "target",
+   "summary": "Performance campaigns that turn ad spend into measurable ROI.",
+   "detail": "Full-funnel paid media on Google and Meta with performance tracking, creative testing and continuous optimisation — built around cost per lead and closed deals, not vanity metrics.",
+   "points": "Lead generation campaigns, Creative testing, Conversion tracking, Weekly reporting"
+  },
+  {
+   "id": "seo",
+   "title": "Search Engine Optimization",
+   "icon": "search",
+   "summary": "Dominate search rankings for the keywords that matter.",
+   "detail": "Technical SEO, content and local search that build durable organic visibility and compound month after month.",
+   "points": "Technical audit, On-page & content, Local SEO, Rank tracking"
+  },
+  {
+   "id": "social",
+   "title": "Social Media Management",
+   "icon": "chat",
+   "summary": "Strategic social storytelling that builds communities and drives loyalty.",
+   "detail": "Content calendars, creatives, reels and community management that keep your brand consistent and visible.",
+   "points": "Content calendar, Creatives & reels, Community management, Monthly insights"
+  },
+  {
+   "id": "design",
+   "title": "Branding & Graphic Design",
+   "icon": "pen",
+   "summary": "Visual identities and marketing assets that captivate and convert.",
+   "detail": "Logos, brand systems, brochures, hoardings and campaign creatives designed to sell.",
+   "points": "Logo & identity, Brochures, Hoardings, Ad creatives"
+  },
+  {
+   "id": "video",
+   "title": "Video Production",
+   "icon": "play",
+   "summary": "Reels, influencer shoots and video content that stops the scroll.",
+   "detail": "Short-form video, influencer shoots, walkthroughs and AI-assisted video content for every platform.",
+   "points": "Reels & Shorts, Influencer shoots, Property walkthroughs, AI video"
+  },
+  {
+   "id": "ai",
+   "title": "AI Automation & CRM",
+   "icon": "spark",
+   "summary": "Intelligent systems that automate workflows and scale your business.",
+   "detail": "Workflow automation, AI agents, CRM integrations and dashboards that remove manual bottlenecks — from lead routing to automated follow-ups.",
+   "points": "Workflow automation, AI agents, CRM integrations, Custom dashboards"
+  },
+  {
+   "id": "web",
+   "title": "Website Development",
+   "icon": "code",
+   "summary": "Fast, responsive websites engineered for performance and conversion.",
+   "detail": "SEO-friendly business websites and landing pages designed to convert visitors into enquiries.",
+   "points": "Business websites, Landing pages, Speed & SEO, Analytics setup"
+  },
+  {
+   "id": "app",
+   "title": "App Development",
+   "icon": "phone",
+   "summary": "Next-generation mobile and web applications for modern businesses.",
+   "detail": "Custom web and mobile apps — from patient report tools to lead management software.",
+   "points": "Web apps, Mobile apps, Admin dashboards, Integrations"
+  }
+ ],
+ "industries": [
+  {
+   "id": "real-estate",
+   "title": "Real Estate",
+   "summary": "Our core vertical — launch campaigns, lead generation and sales enablement for developers, channel partners and mandate firms across Pune and Mumbai.",
+   "image": ""
+  },
+  {
+   "id": "healthcare",
+   "title": "Healthcare & Diagnostics",
+   "summary": "Patient acquisition, local search and digital tools for diagnostic centres and clinics.",
+   "image": ""
+  },
+  {
+   "id": "hospitality",
+   "title": "Hospitality & Lifestyle",
+   "summary": "Bookings, corporate gifting and footfall campaigns for resorts, lounges and venues.",
+   "image": ""
+  },
+  {
+   "id": "events",
+   "title": "Events & Creators",
+   "summary": "Audience building and promotion for event organisers and content creators.",
+   "image": ""
+  }
+ ],
+ "clients": [
+  {
+   "id": "c1",
+   "name": "Abri Crystal",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-abri-crystal.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c2",
+   "name": "Airavat",
+   "industry": "real-estate",
+   "logo": "",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c3",
+   "name": "Green One",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-green-one.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c4",
+   "name": "Ivory Vista",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-ivory-vista.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c5",
+   "name": "Pinecliff Realty",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-pinecliff-realty.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c6",
+   "name": "Royal Complex",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-royal-complex.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c7",
+   "name": "Siddhi Aspire",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-siddhi-aspire.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c8",
+   "name": "Aurum Abir",
+   "industry": "real-estate",
+   "logo": "assets/img/logo-aurum-abir.webp",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c10",
+   "name": "Madhavnidan Diagnostic Center",
+   "industry": "healthcare",
+   "logo": "",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c11",
+   "name": "De LUSH Resort",
+   "industry": "hospitality",
+   "logo": "",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c12",
+   "name": "Mayavi",
+   "industry": "hospitality",
+   "logo": "",
+   "url": "",
+   "visible": true
+  },
+  {
+   "id": "c15",
+   "name": "Manavi's Kitchen",
+   "industry": "events",
+   "logo": "",
+   "url": "",
+   "visible": true
+  }
+ ],
+ "caseStudies": [
+  {
+   "id": "siddhi-aspire",
+   "title": "Siddhi Aspire",
+   "client": "Siddhi Aspire",
+   "industry": "real-estate",
+   "location": "Ambegaon Budruk, Pune",
+   "image": "assets/img/case-siddhi-aspire.webp",
+   "tags": "Brand Identity, Launch Creative, Meta Ads",
+   "summary": "Launch-ready creative across hoardings, brochures, digital ads and social — backed by Meta lead generation.",
+   "challenge": "Launch a residential project in South Pune and build a steady pipeline of qualified buyer enquiries.",
+   "solution": "Launch creative system across hoardings, brochures, digital ads and social, paired with Meta Ads lead generation campaigns.",
+   "metrics": "1,700 | Leads generated; ₹140 | Cost per lead; Sold out | A & B wings",
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "green-one",
+   "title": "Green One",
+   "client": "Green One",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "assets/img/case-green-one.webp",
+   "tags": "Branding, Sustainability, Meta Ads",
+   "summary": "Sustainable luxury positioning connecting eco-conscious design with premium living.",
+   "challenge": "Position an eco-conscious project as premium living and generate high-intent enquiries.",
+   "solution": "Sustainability-led brand story with promotional creatives and Meta Ads lead generation.",
+   "metrics": "1,500+ | Leads generated; ₹41 | Cost per lead",
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "airavat",
+   "title": "Airavat",
+   "client": "Airavat",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "assets/img/case-airavat.webp",
+   "tags": "Property Marketing, Creative Direction, Campaigns",
+   "summary": "Aspirational storytelling and performance-driven distribution for a luxury development.",
+   "challenge": "Create aspiration around a luxury development and convert it into buyer demand.",
+   "solution": "Creative direction and campaign storytelling distributed through performance-driven Meta Ads.",
+   "metrics": "800 | Leads generated; Sold out | Project status",
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "aurum-abir",
+   "title": "Aurum Abir",
+   "client": "Aurum Abir",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "assets/img/case-aurum-abir.webp",
+   "tags": "Brand Identity, Cultural Design, Collateral",
+   "summary": "Brand identity balancing cultural resonance with contemporary luxury.",
+   "challenge": "Build a distinct identity and drive enquiries for 1 BHK inventory.",
+   "solution": "Culturally rooted brand identity and collateral with Meta Ads lead generation.",
+   "metrics": "600+ | Leads generated; ₹77 | Cost per lead; Sold out | 1 BHK inventory",
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "royal-complex",
+   "title": "Royal Complex",
+   "client": "Royal Complex",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "assets/img/case-royal-complex.webp",
+   "tags": "Branding, Brochures, Social Media, Launch Campaign",
+   "summary": "End-to-end brand launch and property marketing for a premium residential development.",
+   "challenge": "Launch a premium residential development end to end.",
+   "solution": "Branding, brochures, social media and a launch campaign powered by Meta Ads lead generation.",
+   "metrics": "400+ | Leads generated; ₹169 | Cost per lead; Sold out | Project status",
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "ivory-vista",
+   "title": "Ivory Vista",
+   "client": "Ivory Vista",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "assets/img/case-ivory-vista.webp",
+   "tags": "Property Ads, Premium Social, Print",
+   "summary": "Refined property advertisements and social creatives for discerning buyers.",
+   "challenge": "Reach discerning buyers at an efficient cost per lead.",
+   "solution": "Refined property ads, premium social creatives and print, with tightly targeted Meta campaigns.",
+   "metrics": "200+ | Leads generated; ₹25 | Cost per lead; ~70% | Inventory sold",
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "abri-crystal",
+   "title": "Abri Crystal",
+   "client": "Abri Crystal",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "assets/img/case-abri-crystal.webp",
+   "tags": "Print Design, Social Creatives, Brand Identity",
+   "summary": "Premium visual toolkit — ads, social creatives and print-ready collateral.",
+   "challenge": "Give the project a premium, consistent visual presence across channels.",
+   "solution": "A complete visual toolkit: ads, social creatives and print-ready collateral.",
+   "metrics": "",
+   "featured": false,
+   "visible": true
+  },
+  {
+   "id": "indu-aspire",
+   "title": "Indu Aspire",
+   "client": "Indu Aspire",
+   "industry": "real-estate",
+   "location": "Pune",
+   "image": "",
+   "tags": "New Launch, EOI Campaign, Meta Ads",
+   "summary": "Expression-of-interest campaign for a new residential launch.",
+   "challenge": "Build early demand during the EOI phase of a new launch.",
+   "solution": "Meta Ads lead generation focused on early-interest buyers.",
+   "metrics": "100 | EOI-phase leads; ₹95 | Cost per lead",
+   "featured": false,
+   "visible": true
+  }
+ ],
+ "videos": [],
+ "posts": [
+  {
+   "id": "p1",
+   "slug": "why-digital-marketing-agency-pune-matters",
+   "title": "Why a Digital Marketing Agency in Pune Matters for Growing Brands",
+   "category": "Digital Marketing",
+   "date": "2026-06-01",
+   "author": "Crestovia Team",
+   "cover": "",
+   "excerpt": "How partnering with a local digital marketing agency in Pune helps with SEO, ads, websites, and faster go-to-market execution.",
+   "body": "Choosing a digital marketing agency in Pune gives growing brands a partner who understands Maharashtra's competitive markets while executing modern SEO, ads, and web experiences.\n\nCrestovia combines website development, SEO, Google Ads, Meta Ads, branding, and AI automation so your funnel stays consistent from first click to closed deal.\n\nIf you are evaluating SEO company options in Pune or need a Google Ads agency in Pune, start with clear KPIs — then pick a team that reports against them weekly.",
+   "published": true
+  },
+  {
+   "id": "p2",
+   "slug": "seo-vs-google-ads-for-indian-businesses",
+   "title": "SEO vs Google Ads: What Indian Businesses Should Prioritize",
+   "category": "SEO & Ads",
+   "date": "2026-06-15",
+   "author": "Crestovia Team",
+   "cover": "",
+   "excerpt": "A practical guide to balancing organic SEO and paid Google Ads for sustainable lead generation in India.",
+   "body": "SEO builds durable visibility; Google Ads captures high-intent demand quickly. Most businesses in Pune and across India need both — sequenced by budget and sales cycle.\n\nUse SEO for educational and category queries, and Google Ads for bottom-funnel keywords where conversion rates justify CPA.\n\nCrestovia's SEO and paid media teams collaborate so messaging, landing pages, and analytics stay aligned.",
+   "published": true
+  }
+ ],
+ "about": {
+  "headline": "Results, not just reports.",
+  "body": "Crestovia is a Pune-based digital marketing agency built for businesses that want results, not just reports. Founded by Prajakta Pawar and Vinit Gaikwad, we pair sharp technical execution with hands-on client partnership — because great marketing needs both a strategist who understands the numbers and a team that understands your business.\n\nWe started Crestovia with a simple belief: most agencies either talk a big game about strategy or hide behind vanity metrics. We built something different — an agency where every campaign is engineered for measurable growth, and every client relationship is a partnership, not a transaction.",
+  "image": "assets/img/about-team.webp",
+  "vision": "To become one of India's most trusted creative and technology companies by helping businesses grow through innovation, strategy, and meaningful digital experiences.",
+  "mission": "To empower brands through creative design, strategic marketing, AI-powered automation, and scalable digital solutions that drive measurable business growth.",
+  "values": "Creativity | We transform ideas into memorable digital experiences.; Innovation | We combine creativity and technology to solve real business challenges.; Transparency | Every partnership is built on trust, honesty and long-term collaboration.; Excellence | We never settle for average. Every detail reflects our commitment to quality.",
+  "founders": "Prajakta Pawar | Co-founder; Vinit Gaikwad | Co-founder",
+  "visionImage": "assets/img/about-vision.webp",
+  "missionImage": "assets/img/about-mission.webp"
+ },
+ "faqs": [
+  {
+   "id": "f1",
+   "q": "Why choose Crestovia?",
+   "a": "Crestovia is a digital marketing agency in Pune focused on measurable growth. We combine strategy, design, website development, SEO, paid ads, and AI automation under one partner — so campaigns stay aligned and results stay accountable."
+  },
+  {
+   "id": "f2",
+   "q": "What services do you provide?",
+   "a": "We offer website development, SEO, Google Ads, Meta Ads, branding and graphic design, social media marketing, video production, real estate marketing, app development, and AI / CRM automation for businesses across India."
+  },
+  {
+   "id": "f3",
+   "q": "Do you offer AI Automation?",
+   "a": "Yes. We build intelligent workflows, CRM automation, and AI-assisted tools that reduce manual work and improve lead handling."
+  },
+  {
+   "id": "f4",
+   "q": "Do you build websites?",
+   "a": "Yes. Our website development team in Pune builds fast, responsive, SEO-friendly business websites and landing pages designed to convert."
+  },
+  {
+   "id": "f5",
+   "q": "Do you provide Google Ads?",
+   "a": "Yes. We run Google Ads and Meta Ads with performance tracking, creative testing, and continuous optimisation."
+  },
+  {
+   "id": "f6",
+   "q": "Where is Crestovia based?",
+   "a": "Crestovia is based in Baner, Pune, Maharashtra, India, and works with clients across India and remote teams worldwide."
+  },
+  {
+   "id": "f7",
+   "q": "How do we start?",
+   "a": "With a free marketing consultation and audit. If you like what we find, we move forward to a paid engagement."
+  }
+ ],
+ "contactServices": "Real Estate Marketing, Meta Ads, Google Ads, SEO, Social Media Marketing, Graphic Design, Video Production, Website Development, App Development, AI Automation, Other",
+ "budgets": "Under ₹25K, ₹25K–₹50K, ₹50K–₹1L, ₹1L–₹5L, ₹5L+"
+}
