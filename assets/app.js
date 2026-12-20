@@ -408,9 +408,17 @@ const sections = $$('main section');
 const toneOf = s => s.dataset.tone === 'dark' ? 1 : 0;
 let current = null, toneNow = toneOf(sections[0] || document.body);
 let poseId = 'home';
-function setPose(id) { poseId = id; const p = POSE[id] || POSE.home; if (!stage.pos.set) return; let y = p[1], sc = p[3] * (mobile && id !== 'home' ? .7 : 1);
-  if (mobile && id === 'home') { const k = Math.min(1, (innerHeight - 260) / 584); sc *= k; y += (1 - Math.min(1, innerHeight / 844)) * 1.6; }
-  stage.pos.set(p[0] * halfW(), y, 0); stage.rotY = p[2]; stage.s = sc; }
+function setPose(id) {
+  poseId = id; const p = POSE[id] || POSE.home; if (!stage.pos.set) return;
+  if (id === 'home' && $('#heroVisual')) {
+    // fit the scene inside the empty box reserved for it in the hero (works on every screen shape)
+    const r = $('#heroVisual').getBoundingClientRect(), top = r.top + scrollY, W = innerWidth, H = innerHeight, hh = 2.84, hw = halfW();
+    const cx = (r.left + r.width / 2) / W * 2 - 1, cy = 1 - (top + r.height / 2) / H * 2;
+    const sc = Math.min(r.width / W * 2 * hw / 3.6, r.height / H * 2 * hh / 4.2);
+    stage.pos.set(cx * hw, cy * hh - .25 * sc, 0); stage.rotY = p[2]; stage.s = Math.max(.2, sc); return;
+  }
+  stage.pos.set(p[0] * halfW(), p[1], 0); stage.rotY = p[2]; stage.s = p[3] * (mobile ? .7 : 1);
+}
 addEventListener('resize', () => setPose(poseId));
 setPose('home');
 
