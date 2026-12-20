@@ -39,7 +39,7 @@ export default async function handler(req, res) {
         return send(res, 200, { ok: true }, { 'Set-Cookie': makeCookie() });
       }
       case 'POST logout': return send(res, 200, { ok: true }, { 'Set-Cookie': clearCookie });
-      case 'GET me': return send(res, 200, { authed: isAuthed(req), storage: store.usingBlob ? 'blob' : 'local' }, { 'Cache-Control': 'no-store' });
+      case 'GET me': return send(res, 200, { authed: isAuthed(req), storage: store.usingBlob ? 'blob' : (process.env.VERCEL ? 'missing' : 'local'), tokenName: store.tokenName, passwordSet: !!process.env.ADMIN_PASSWORD || !process.env.VERCEL }, { 'Cache-Control': 'no-store' });
       case 'POST admin/upload': {
         if (!requireAuth(req, res)) return;
         const name = url.searchParams.get('name') || 'file';
@@ -93,6 +93,14 @@ export default async function handler(req, res) {
         if (!requireAuth(req, res)) return;
         await store.deleteLead(url.searchParams.get('id'));
         return send(res, 200, { ok: true });
+      }
+      case 'GET media': {
+        // only used when the Blob store is private: streams the file to visitors
+        const f = await store.readMedia('media/' + (url.searchParams.get('p') || ''));
+        if (!f) { res.statusCode = 404; return res.end('Not found'); }
+        res.setHeader('Content-Type', f.type || 'application/octet-stream');
+        res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+        return res.end(f.buf);
       }
       case 'GET home': return renderHome(req, res);
       case 'GET blog': return renderPost(req, res, url.searchParams.get('slug'));

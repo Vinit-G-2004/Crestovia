@@ -1,27 +1,106 @@
 {
   "cleanUrls": true,
-  "functions": { "api/index.js": { "includeFiles": "{site.html,blog.html,data/seed.json}", "maxDuration": 30 } },
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{site.html,blog.html,data/seed.json}",
+      "maxDuration": 30
+    }
+  },
   "rewrites": [
-    { "source": "/", "destination": "/api/index?route=home" },
-    { "source": "/blog/:slug", "destination": "/api/index?route=blog&slug=:slug" },
-    { "source": "/sitemap.xml", "destination": "/api/index?route=sitemap" },
-    { "source": "/robots.txt", "destination": "/api/index?route=robots" },
-    { "source": "/admin", "destination": "/admin/index.html" },
-    { "source": "/api/:path*", "destination": "/api/index?route=:path*" }
+    {
+      "source": "/",
+      "destination": "/api/index?route=home"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/index?route=blog&slug=:slug"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/index?route=sitemap"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/api/index?route=robots"
+    },
+    {
+      "source": "/media/:p",
+      "destination": "/api/index?route=media&p=:p"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index?route=:path*"
+    }
   ],
   "redirects": [
-    { "source": "/blogs/:slug", "destination": "/blog/:slug", "permanent": true },
-    { "source": "/blogs", "destination": "/#blogs", "permanent": true },
-    { "source": "/our-work", "destination": "/#work", "permanent": true },
-    { "source": "/portfolio", "destination": "/#work", "permanent": true },
-    { "source": "/about", "destination": "/#about", "permanent": true },
-    { "source": "/contact", "destination": "/#contact", "permanent": true },
-    { "source": "/services", "destination": "/#services", "permanent": true },
-    { "source": "/services/:slug", "destination": "/#services", "permanent": true },
-    { "source": "/:slug(branding|seo-services|meta-ads|social-media-marketing|ai-automation|website-development)", "destination": "/#services", "permanent": true }
+    {
+      "source": "/blogs/:slug",
+      "destination": "/blog/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/blogs",
+      "destination": "/#blogs",
+      "permanent": true
+    },
+    {
+      "source": "/our-work",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/services/:slug",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/:slug(branding|seo-services|meta-ads|social-media-marketing|ai-automation|website-development)",
+      "destination": "/#services",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] },
-    { "source": "/admin/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
   ]
 }
