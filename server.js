@@ -1,6 +1,7 @@
 // Production server for Hostinger (or any Node.js host): `npm start`.
 // Serves the website, admin panel and API from one process, using the same routes as vercel.json.
 import http from 'node:http';
+import { readFileSync } from "node:fs";
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,7 +9,7 @@ import handler from './api/index.js';
 import { dataDir } from './lib/store.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const conf = JSON.parse(await fs.readFile(path.join(ROOT, 'vercel.json'), 'utf8'));
+const conf = JSON.parse(readFileSync(path.join(ROOT, "vercel.json"), 'utf8'));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.json': 'application/json', '.mp4': 'video/mp4', '.webm': 'video/webm', '.pdf': 'application/pdf' };
 // only these folders are ever served as files — code, data and settings stay private
 const PUBLIC = ['/assets/', '/admin/'];
