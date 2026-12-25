@@ -2,7 +2,8 @@
 import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import handler from './api/index.js';
+process.env.CV_DEV ||= '1'; // must be set before the API loads
+const { default: handler } = await import('./api/index.js');
 
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.json': 'application/json', '.mp4': 'video/mp4' };
 const conf = JSON.parse(await fs.readFile('vercel.json', 'utf8'));

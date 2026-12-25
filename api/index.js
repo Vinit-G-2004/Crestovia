@@ -2,6 +2,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { marked } from 'marked';
+import { fileURLToPath } from 'node:url';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 import * as store from '../lib/store.js';
 import { checkPassword, makeCookie, clearCookie, isAuthed, requireAuth, send, readBody } from '../lib/auth.js';
 
@@ -39,7 +41,7 @@ export default async function handler(req, res) {
         return send(res, 200, { ok: true }, { 'Set-Cookie': makeCookie() });
       }
       case 'POST logout': return send(res, 200, { ok: true }, { 'Set-Cookie': clearCookie });
-      case 'GET me': return send(res, 200, { authed: isAuthed(req), storage: store.usingBlob ? 'blob' : (process.env.VERCEL ? 'missing' : 'local'), tokenName: store.tokenName, passwordSet: !!process.env.ADMIN_PASSWORD || !process.env.VERCEL }, { 'Cache-Control': 'no-store' });
+      case 'GET me': return send(res, 200, { authed: isAuthed(req), storage: store.usingBlob ? 'blob' : (process.env.VERCEL ? 'missing' : process.env.CV_DEV ? 'local' : 'disk'), tokenName: store.tokenName, passwordSet: !!process.env.ADMIN_PASSWORD || !process.env.VERCEL }, { 'Cache-Control': 'no-store' });
       case 'POST admin/upload': {
         if (!requireAuth(req, res)) return;
         const name = url.searchParams.get('name') || 'file';
@@ -131,7 +133,7 @@ function publicView(d) {
 }
 
 async function template(name) {
-  return fs.readFile(path.join(process.cwd(), name), 'utf8');
+  return fs.readFile(path.join(ROOT, name), 'utf8');
 }
 
 function headTags(s, { title, description, image, url, type = 'website' }) {

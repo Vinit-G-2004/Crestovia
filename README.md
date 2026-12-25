@@ -13,7 +13,19 @@ Single-scroll 3D website (Three.js + GSAP), synthesised sound design, YouTube Sh
 | `data/seed.json` | Starting content, taken from the current crestovia.in |
 | `vercel.json` | Routes, plus redirects from old URLs (`/our-work`, `/blogs/...`, `/meta-ads`, …) so existing Google rankings carry over |
 
-## Deploy on Vercel (about 10 minutes)
+## Deploy on Hostinger (Node.js Web App)
+
+Needs a Hostinger **Business** web hosting plan or any **Cloud** plan (these include Node.js Web Apps).
+
+1. hPanel → **Websites → Add Website → Node.js App** → **Import Git repository** → connect GitHub and pick the **Crestovia** repo, branch `main`.
+2. Build settings: Framework preset **Express** (or Other), Node.js version **22**, Build command **`npm install`** (or leave empty), Entry file **`server.js`**, Output directory empty.
+3. Environment variables: add **`ADMIN_PASSWORD`** (a strong password). Optional: `ADMIN_SECRET` (any long random text).
+4. Deploy. Open `https://yourdomain/admin`, sign in, press **Publish changes** once.
+5. Connect `crestovia.in` to the web app in hPanel (Domains). Every `git push` redeploys automatically.
+
+Your content, uploads and leads are saved in `~/crestovia-data` on the server — outside the app folder, so redeploys never erase them. Download that folder from File Manager now and then as a backup.
+
+## Deploy on Vercel (alternative)
 
 1. **Put the code on GitHub.** Create a new private repository and upload this folder (everything except `node_modules` and `.data`).
 2. **Import into Vercel.** vercel.com → Add New → Project → pick the repository. Framework preset: **Other**. Leave build settings empty. Deploy.
